@@ -1,0 +1,14 @@
+Project Concept: Shape Display App
+
+Inheritance:
+- Base class: Shape
+- Child classes: Circle, Square, Triangle
+
+Polymorphism:
+- Method: DisplayText() overridden by each shape
+
+Encapsulation:
+- Properties: Color, Name (with getter/setters and validation)
+
+Abstraction:
+- Methods: Draw() calls DisplayText() internally
